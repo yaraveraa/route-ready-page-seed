@@ -28,3 +28,7 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+- Menu data lives in src/lib/menu.ts so prices are edited in one place.
+- vercel.json at the root is required by the user for Vercel deploys; keep it.
