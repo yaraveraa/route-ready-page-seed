@@ -31,4 +31,4 @@ use the editor.
 
 ## Project rules
 - Menu data lives in src/lib/menu.ts so prices are edited in one place.
-- vercel.json at the root is required by the user for Vercel deploys; keep it.
+- Reservation form stays client-only (validation + on-screen confirmation); user does not want it stored.
