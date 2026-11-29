@@ -2,8 +2,8 @@ import { createFileRoute } from "@tanstack/react-router";
 import { useState, type FormEvent } from "react";
 import { MENU } from "@/lib/menu";
 import hero from "@/assets/hero-brunch.jpg";
-import logo from "@/assets/logo_meraki.png.asset.json";
-import cucei from "@/assets/logo-cucei-udg-blanco.png.asset.json";
+import logo from "@/assets/logo_meraki.png";
+import cucei from "@/assets/logo-cucei-udg-blanco.png";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -50,7 +50,7 @@ function Navbar() {
     <header className="fixed inset-x-0 top-0 z-50 border-b border-border bg-background/90 backdrop-blur-md">
       <nav className="mx-auto flex max-w-6xl items-center justify-between px-5 py-3">
         <a href="#inicio" className="flex items-center gap-3">
-          <img src={logo.url} alt="Logo Meraki" className="h-10 w-auto rounded bg-card" />
+          <img src={logo} alt="Logo Meraki" className="h-10 w-auto rounded bg-card" />
           <span className="font-serif text-lg font-semibold">Meraki Coffee &amp; Food</span>
         </a>
         <ul className="hidden gap-6 text-sm lg:flex">
@@ -307,7 +307,7 @@ function Footer() {
           <p className="mt-6 text-xs opacity-70">© {new Date().getFullYear()} Meraki Coffee &amp; Food. Todos los derechos reservados.</p>
         </div>
         <div className="rounded-2xl border border-primary-foreground/20 p-6">
-          <img src={cucei.url} alt="Universidad de Guadalajara – CUCEI" loading="lazy" className="h-auto w-full max-w-md" />
+          <img src={cucei} alt="Universidad de Guadalajara – CUCEI" loading="lazy" className="h-auto w-full max-w-md" />
           <dl className="mt-5 grid gap-1.5 text-sm">
             <div><dt className="inline font-medium">Alumno: </dt><dd className="inline opacity-85">Yara Susana Vera Godínez</dd></div>
             <div><dt className="inline font-medium">Materia: </dt><dd className="inline opacity-85">Desarrollo de Aplicaciones Web en la Nube y Móviles</dd></div>
